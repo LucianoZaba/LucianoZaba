@@ -1,18 +1,20 @@
-### Hola, soy Luciano 👋 | Python Developer | Computer Vision
+# Luciano Zabaletta
 
-Automatizo negocios con Python: desde Excel hasta Visión Artificial.
+Founder of **ZabaLABs**. We build custom software for operations teams: service orders, equipment, inventory and follow-up, designed around how each team already works. Remote from Argentina.
 
-**Lo que hago para clientes en Workana:**
-- 👁️ **Visión Artificial:** Conteo de personas/productos, detección con YOLO / OpenCV, OCR de facturas/DNIs
-- 🤖 **Automatización:** Excel / Google Sheets con Pandas
-- 🕷️ **Web Scraping:** Precios de Meli / Proveedores a Sheets automático
-- ⚡ **APIs & Bots:** FastAPI + WhatsApp/Telegram
+**What we build**
 
-**Stack:** Python, OpenCV, YOLOv8, Pandas, FastAPI, Playwright
+- Internal systems for service, warehouse and production workflows
+- Reports and dashboards on top of the tools a team already uses
+- Small, well-defined projects scoped around one workflow
 
-**Proyectos:**
-- 👉 `excel-report-automator` - Limpieza de reportes
-- 👉 `vision-counter` - Conteo de objetos con YOLO [próximo]
-- 👉 `ocr-facturas` - De foto de factura a Excel [próximo]
+**Links**
 
-📫 Workana: [tu link]
+- Concept pages: [samples.zabalabs.tech](https://samples.zabalabs.tech)
+- Website: [zabalabs.tech](https://zabalabs.tech)
+- WhatsApp: [+54 9 11 2632-6367](https://wa.me/5491126326367)
+
+**Selected repositories**
+
+- [`zabalabs-web`](https://github.com/LucianoZaba/zabalabs-web) — product landing pages, static HTML/CSS/JS
+- [`excel-report-automator`](https://github.com/LucianoZaba/excel-report-automator) — Excel/CSV cleanup and reporting pipeline (Python, Pandas, SQLite)
